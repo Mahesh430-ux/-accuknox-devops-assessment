@@ -30,4 +30,4 @@ jobs:
         with:
           context: ./wisecow
           push: true
-          tags: ghcr.io/${{ github.repository }}:latest
+          tags: ghcr.io/mahesh430-ux/accuknox-devops-assessment:latest
