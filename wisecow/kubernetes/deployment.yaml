@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:latest
-          imagePullPolicy: IfNotPresent
+          image: ghcr.io/mahesh430-ux/accuknox-devops-assessment:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 4499
           readinessProbe:

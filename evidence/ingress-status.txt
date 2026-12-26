@@ -1,0 +1,2 @@
+NAME              CLASS     HOSTS                 ADDRESS      PORTS     AGE
+wisecow-ingress   traefik   wisecow.example.com   172.18.0.5   80, 443   4m54s

@@ -1,0 +1,5 @@
+NAMESPACE     NAME              TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)                      AGE
+default       kubernetes        ClusterIP      10.96.0.1       <none>        443/TCP                      213d
+default       wisecow-service   NodePort       10.96.54.79     <none>        4499:30499/TCP               15h
+kube-system   kube-dns          ClusterIP      10.96.0.10      <none>        53/UDP,53/TCP,9153/TCP       213d
+traefik       traefik           LoadBalancer   10.96.145.115   172.18.0.5    80:32654/TCP,443:32070/TCP   9m39s

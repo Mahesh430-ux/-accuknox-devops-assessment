@@ -1,0 +1,15 @@
+Name:             wisecow-ingress
+Labels:           <none>
+Namespace:        default
+Address:          172.18.0.5
+Ingress Class:    traefik
+Default backend:  <default>
+TLS:
+  wisecow-tls terminates wisecow.example.com
+Rules:
+  Host                 Path  Backends
+  ----                 ----  --------
+  wisecow.example.com  
+                       /   wisecow-service:4499 (10.244.0.7:4499,10.244.0.8:4499)
+Annotations:           <none>
+Events:                <none>

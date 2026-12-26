@@ -3,10 +3,13 @@ kind: Ingress
 metadata:
   name: wisecow-ingress
 spec:
+  ingressClassName: traefik
+
   tls:
     - hosts:
         - wisecow.example.com
       secretName: wisecow-tls
+
   rules:
     - host: wisecow.example.com
       http:
